@@ -1,0 +1,441 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#050505;
+color:#fff;
+overflow-x:hidden;
+}
+
+#stars{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background:
+radial-gradient(white 1px,transparent 1px);
+background-size:40px 40px;
+opacity:.12;
+animation:stars 90s linear infinite;
+z-index:-1;
+}
+
+@keyframes stars{
+from{transform:translateY(0);}
+to{transform:translateY(-800px);}
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.glass{
+width:850px;
+max-width:95%;
+padding:60px;
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.15);
+backdrop-filter:blur(20px);
+border-radius:30px;
+text-align:center;
+box-shadow:0 0 40px rgba(255,0,80,.25);
+}
+
+h1{
+font-size:70px;
+margin-bottom:15px;
+text-shadow:0 0 20px #ff2d55;
+}
+
+h2{
+font-size:40px;
+margin-bottom:25px;
+color:#ff5e7e;
+}
+
+p{
+font-size:22px;
+line-height:1.8;
+}
+
+button{
+margin-top:40px;
+padding:18px 45px;
+border:none;
+border-radius:50px;
+background:#ff2d55;
+color:white;
+font-size:22px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.07);
+box-shadow:0 0 25px #ff2d55;
+}
+
+section{
+padding:120px 10%;
+}
+
+.photos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.photos img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.photos img:hover{
+transform:scale(1.05);
+box-shadow:0 0 25px #ff2d55;
+}
+
+.reason{
+margin-top:20px;
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,.05);
+}
+
+.final{
+text-align:center;
+padding-bottom:180px;
+}
+
+#puzzlePage {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #18001f, #6b1748, #21001f);
+}
+
+.puzzle-box {
+    width: 90%;
+    max-width: 550px;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 30px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+.puzzle-box h1 {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.puzzle-number {
+    color: #ff9fba;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#puzzleQuestion {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+#puzzleAnswer {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    font-size: 17px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.puzzle-box button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 15px;
+    background: #ff4f81;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#puzzleResult {
+    color: white;
+    min-height: 30px;
+    margin-top: 20px;
+}
+/* BİZİM HİKÂYEMİZ */
+
+.story {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.story h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.story-intro {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    line-height: 1.7;
+    opacity: 0.85;
+}
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: rgba(255,255,255,0.35);
+    transform: translateX(-50%);
+}
+
+.story-item {
+    width: 50%;
+    padding: 20px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.story-item:nth-child(odd) {
+    left: 0;
+    text-align: right;
+}
+
+.story-item:nth-child(even) {
+    left: 50%;
+    text-align: left;
+}
+
+.story-date {
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.story-card {
+    padding: 22px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.story-card h3 {
+    margin-top: 0;
+}
+
+.story-card p {
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+
+    .timeline::before {
+        left: 10px;
+    }
+
+    .story-item,
+    .story-item:nth-child(odd),
+    .story-item:nth-child(even) {
+        width: 100%;
+        left: 0;
+        text-align: left;
+        padding-left: 35px;
+    }
+
+    .story h2 {
+        font-size: 28px;
+    }
+
+    .story-card {
+        padding: 18px;
+    }
+}
+
+/* BÖLÜMLER ARASINDAKİ BOŞLUKLARI AZALT */
+
+.message,
+.gallery,
+.counter,
+.reasons,
+.final {
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+}
+
+.message h2,
+.gallery h2,
+.counter h2,
+.reasons h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.message p {
+    margin-top: 0;
+    line-height: 1.6;
+}
+
+.photos {
+    margin-top: 15px;
+}
+
+#loveCounter {
+    margin-top: 10px;
+}
+
+.reasons .reason {
+    margin-top: 10px;
+}
+
+.final {
+    margin-top: 0;
+}
+css
+/* FİNAL SÜRPRİZ */
+
+.final {
+    text-align: center;
+    padding: 70px 20px !important;
+}
+
+.final-heart {
+    font-size: 55px;
+    animation: heartbeat 1.5s infinite;
+}
+
+.final h2 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.final-question {
+    max-width: 500px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+}
+
+#surpriseBtn {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    background: white;
+    color: #e91e63;
+    transition: 0.3s;
+}
+
+#surpriseBtn:hover {
+    transform: scale(1.08);
+}
+
+.surprise-message {
+    display: none;
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 35px 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.13);
+    backdrop-filter: blur(12px);
+    animation: surpriseOpen 0.8s ease;
+}
+
+.surprise-message h1 {
+    font-size: 30px;
+}
+
+.surprise-message p {
+    line-height: 1.8;
+}
+
+.big-heart {
+    font-size: 65px;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+}
+
+@keyframes surpriseOpen {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .final {
+        padding: 45px 15px !important;
+    }
+
+    .final h2 {
+        font-size: 28px;
+    }
+
+    .surprise-message {
+        padding: 25px 18px;
+    }
+
+    .surprise-message h1 {
+        font-size: 25px;
+    }
+}
+#surpriseMessage {
+    display: none;
+}
+
+
+
